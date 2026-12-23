@@ -8,6 +8,8 @@
 NS_ASSUME_NONNULL_BEGIN
 
 @interface AdbidMaterialModel : NSObject
+
+@property (nonatomic, copy, nullable) NSString *adId;
 /// 广告标题
 @property (nonatomic, copy, nullable) NSString *title;
 /// 广告描述
